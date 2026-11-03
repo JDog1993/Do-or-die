@@ -6824,69 +6824,14 @@
   <type name="Achar">
     <category name="food" />
     <value name="Tier1" />
-    <sell>100</sell>
-    <buy>400</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="Akinaka">
     <category name="weapons" />
     <value name="Tier1" />
     <sell>500</sell>
     <buy>1000</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_Dobermann_Bald">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_Dobermann_Bloody">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_Dobermann_Brown">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_Dobermann_Skinny">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_Dobermann_Vest">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_GermanShepherd_Balding">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_GermanShepherd_Bloody">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_GermanShepherd_Harness">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_CanisFamiliaris_GermanShepherd_Skinny">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_OvisGmelini">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
-  </type>
-  <type name="Animal_VaranusGriseus">
-    <category name="misc" />
-    <sell>N/A</sell>
-    <buy>N/A</buy>
   </type>
   <type name="AssaultBag_Desert">
     <category name="bag" />
@@ -6897,8 +6842,8 @@
   <type name="Ayran">
     <category name="food" />
     <value name="Tier1" />
-    <sell>100</sell>
-    <buy>400</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="AyranBottle">
     <category name="food" />
@@ -6981,8 +6926,8 @@
   <type name="CommonBrick">
     <category name="misc" />
     <value name="Tier1" />
-    <sell>300</sell>
-    <buy>800</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="CoyoteBag_Desert">
     <category name="bag" />
@@ -6993,8 +6938,8 @@
   <type name="DeadLizard">
     <category name="misc" />
     <value name="Tier1" />
-    <sell>100</sell>
-    <buy>200</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="DigitalCodeLock">
     <category name="misc" />
@@ -7077,14 +7022,14 @@
   <type name="HalvaCan">
     <category name="food" />
     <value name="Tier1" />
-    <sell>100</sell>
-    <buy>400</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="HalvaCan_Opened">
     <category name="food" />
     <value name="Tier1" />
-    <sell>100</sell>
-    <buy>200</buy>
+    <sell>N/A</sell>
+    <buy>N/A</buy>
   </type>
   <type name="HighCapacityVest_ION">
     <category name="clothing" />

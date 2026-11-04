@@ -6680,14 +6680,14 @@
   <type name="SCARH">
     <category name="weapons" />
     <value name="Tier4" />
-    <sell>12000</sell>
-    <buy>27000</buy>
+    <sell>9000</sell>
+    <buy>24000</buy>
   </type>
   <type name="SCARH_Black">
     <category name="weapons" />
     <value name="Tier4" />
-    <sell>15000</sell>
-    <buy>30000</buy>
+    <sell>12000</sell>
+    <buy>27000</buy>
   </type>
       <type name="SCAR_PrecisionBttstck">
     <category name="weapon_accessories" />

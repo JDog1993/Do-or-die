@@ -5350,7 +5350,7 @@
   <type name="Plastic_Explosive">
     <category name="exploseves" />
     <value name="Tier3" />
-    <sell>11000</sell>
+    <sell>5000</sell>
     <buy>N/A</buy>
   </type>
   <type name="RDG2SmokeGrenade_Black">
@@ -5374,13 +5374,13 @@
     <type name="Full IED">
     <category name="exploseves" />
     <value name="Tier4" />
-    <sell>17000</sell>
+    <sell>30000</sell>
     <buy>N/A</buy>
   </type>
   <type name="RemoteDetonator">
     <category name="exploseves" />
     <value name="Tier2" />
-    <sell>5000</sell>
+    <sell>3000</sell>
     <buy>N/A</buy>
   </type>
   <type name="ChernarusMap">
